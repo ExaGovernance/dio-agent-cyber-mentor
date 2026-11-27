@@ -35,7 +35,7 @@ A especialização ensina o agente a seguir o raciocínio de um analista:
 1. Instale o Hermes seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs) e configure um provedor de modelo.
 2. Clone este repositório:
    ```bash
-   git clone https://github.com/ExaGovernance/dio-agent-cyber-mentor.git
+   git clone https://github.com/dev-lockbem/dio-agent-cyber-mentor.git
    cd dio-agent-cyber-mentor
    ```
 3. **Abra o terminal dentro da pasta do projeto** e rode:
